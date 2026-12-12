@@ -1,8 +1,25 @@
-# Whale-Portfolio
+# Portfolio performance and risk
 
-# Unit 4 Homework Assignment: A Whale Off the Port(folio)
+How do professional managers, algorithmic strategies and a custom stock portfolio compare with the S&P 500?
 
-![Portfolio Analysis](Images/portfolio-analysis.png)
+This Python and pandas project uses daily returns to examine how much risk each portfolio takes to achieve its performance.
+
+![Portfolio analysis](Images/portfolio-analysis.png)
+
+## How to read the comparison
+
+| Question | Measure |
+| --- | --- |
+| How would an initial investment have grown? | Cumulative return |
+| When did returns become more volatile? | Rolling standard deviation |
+| Which portfolios moved together? | Correlation |
+| How sensitive was each portfolio to market moves? | Beta relative to the S&P 500 |
+| How much excess return did each unit of volatility earn? | Sharpe ratio |
+
+The comparison starts by converting index prices to daily returns and aligning trading dates across the datasets. Using the same dates keeps a portfolio with a shorter history from gaining an advantage simply because it missed a market decline.
+
+<details>
+<summary>Original coursework and supporting material</summary>
 
 ## Background
 
@@ -10,7 +27,7 @@ Harold's company has been investing in algorithmic trading strategies. Some of t
 
 You just learned these quantitative analysis techniques with Python and Pandas, so Harold has come to you with a challenge—to help him determine which portfolio is performing the best across multiple areas: volatility, returns, risk, and Sharpe ratios.
 
-You need to create a tool (an analysis notebook) that analyzes and visualizes the major metrics of the portfolios across all of these areas, and determine which portfolio outperformed the others. You will be given the historical daily returns of several portfolios: some from the firm's algorithmic portfolios, some that represent the portfolios of famous "whale" investors like Warren Buffett, and some from the big hedge and mutual funds. You will then use this analysis to create a custom portfolio of stocks and compare its performance to that of the other portfolios, as well as the larger market ([S&P 500 Index](https://en.wikipedia.org/wiki/S%26P/TSX_60)).
+You need to create a tool (an analysis notebook) that analyzes and visualizes the major metrics of the portfolios across all of these areas, and determine which portfolio outperformed the others. You will be given the historical daily returns of several portfolios: some from the firm's algorithmic portfolios, some that represent the portfolios of famous "whale" investors like Warren Buffett, and some from the big hedge and mutual funds. You will then use this analysis to create a custom portfolio of stocks and compare its performance to that of the other portfolios, as well as the larger market (S&P 500 Index).
 
 For this homework assignment, you have three main tasks:
 
@@ -208,5 +225,4 @@ Harold is ecstatic that you were able to help him prove that the algorithmic tra
 
 * Be well commented with concise, relevant notes that other developers can understand. (10 points)
 
-
-
+</details>
